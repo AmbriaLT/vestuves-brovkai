@@ -8,12 +8,12 @@
 
 <style>
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Parisienne&display=swap');
 
 body {
     margin: 0;
-    background: #3a2118;
-    color: #f5eadc;
+    background: #351d14;
+    color: #f7eadb;
     text-align: center;
     font-family: 'Cormorant Garamond', serif;
 }
@@ -21,97 +21,116 @@ body {
 .container {
     max-width: 700px;
     margin: auto;
-    padding: 40px 25px;
+    padding: 35px 25px 60px;
 }
 
 
-/* nuotrauka */
+/* NUOTRAUKA */
 
 .photo {
-    height: 420px;
-    background: #4a2b20;
-    border: 1px solid rgba(255,255,255,0.2);
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
     margin-bottom: 60px;
-    font-size: 20px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 
-/* vardai */
 
-.brigita {
-    font-size: 80px;
+/* VARDŲ STILIUS */
+
+.name {
+    font-size: 75px;
     font-weight: 300;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
+    line-height: 1;
 }
 
 .and {
-    font-family: 'Great Vibes', cursive;
+    font-family: 'Parisienne', cursive;
     font-size: 55px;
     margin: 10px;
 }
 
-.rimvydas {
-    font-family: 'Great Vibes', cursive;
-    font-size: 90px;
+
+.place {
+    font-size: 70px;
+    font-family: 'Parisienne', cursive;
+    margin-top: 40px;
 }
+
 
 
 .date {
-    margin-top: 40px;
+    margin-top: 35px;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+
+
+/* LAIKMATIS */
+
+.countdown {
+    margin-top: 35px;
     font-size: 28px;
-    letter-spacing: 4px;
-}
-
-.place {
-    font-size: 24px;
-    margin-top: 15px;
+    letter-spacing: 2px;
 }
 
 
-/* muzika */
 
-.music {
-    margin: 70px 20px;
+/* YOUTUBE */
+
+.music-box {
+
+    margin: 60px auto;
+    padding: 25px;
+
+    border: 1px solid #f7eadb;
+    
+    max-width: 420px;
+
 }
 
-.music a {
-    color: #f5eadc;
+
+.music-box a {
+
+    color: #f7eadb;
     text-decoration: none;
-    font-size: 25px;
+    font-size: 24px;
+
 }
 
 
-/* meniu */
 
-.menu {
-    margin-top: 50px;
-}
-
+/* MENIU */
 
 .menu a {
 
     display:block;
-    padding:35px 10px;
-    border-top:1px solid rgba(255,255,255,0.25);
 
-    color:#f5eadc;
+    padding: 25px 5px;
+
+    border-top: 1px solid rgba(247,234,219,0.3);
+
+    color:#f7eadb;
+
     text-decoration:none;
 
-    font-size:35px;
+    font-size:32px;
 
 }
 
 
 .menu a:last-child {
-    border-bottom:1px solid rgba(255,255,255,0.25);
-}
 
+    border-bottom:1px solid rgba(247,234,219,0.3);
 
-.menu a:hover {
-    opacity:0.7;
 }
 
 
@@ -127,12 +146,14 @@ body {
 
 
 <div class="photo">
-ČIA BUS JŪSŲ NUOTRAUKA
+
+<img src="foto.jpg" alt="Brigita ir Rimvydas">
+
 </div>
 
 
 
-<div class="brigita">
+<div class="name">
 Brigita
 </div>
 
@@ -142,8 +163,14 @@ Brigita
 </div>
 
 
-<div class="rimvydas">
+<div class="name">
 Rimvydas
+</div>
+
+
+
+<div class="place">
+Brovkai
 </div>
 
 
@@ -153,13 +180,14 @@ Rimvydas
 </div>
 
 
-<div class="place">
-Brovkai
+
+<div class="countdown" id="timer">
+
 </div>
 
 
 
-<div class="music">
+<div class="music-box">
 
 <a href="https://www.youtube.com/watch?v=3a0apQS0Khg" target="_blank">
 
@@ -169,6 +197,7 @@ Spustelėkite ir pasinerkite<br>
 </a>
 
 </div>
+
 
 
 
@@ -203,6 +232,41 @@ RSVP anketa
 
 
 </div>
+
+
+
+<script>
+
+var vestuves = new Date("August 27, 2027 14:00:00").getTime();
+
+
+var x = setInterval(function(){
+
+var dabar = new Date().getTime();
+
+var skirtumas = vestuves - dabar;
+
+
+var dienos = Math.floor(skirtumas / (1000*60*60*24));
+
+var valandos = Math.floor((skirtumas % (1000*60*60*24))/(1000*60*60));
+
+var minutes = Math.floor((skirtumas % (1000*60*60))/(1000*60));
+
+var sekundes = Math.floor((skirtumas % (1000*60))/1000);
+
+
+document.getElementById("timer").innerHTML =
+dienos + " dienos " +
+valandos + " val. " +
+minutes + " min. " +
+sekundes + " sek.";
+
+
+},1000);
+
+
+</script>
 
 
 </body>
