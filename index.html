@@ -24,6 +24,9 @@ body {
     padding: 35px 25px 60px;
 }
 
+
+/* NUOTRAUKA */
+
 .photo {
     width: 100%;
     height: 520px;
@@ -36,6 +39,10 @@ body {
     height: 100%;
     object-fit: cover;
 }
+
+
+
+/* VARDŲ STILIUS */
 
 .name {
     font-size: 75px;
@@ -50,17 +57,24 @@ body {
     margin: 10px;
 }
 
+
 .place {
     font-size: 70px;
     font-family: 'Parisienne', cursive;
     margin-top: 40px;
 }
 
+
+
 .date {
     margin-top: 35px;
     font-size: 30px;
     letter-spacing: 3px;
 }
+
+
+
+/* LAIKMATIS */
 
 .countdown-title {
     margin-top: 80px;
@@ -74,106 +88,150 @@ body {
     letter-spacing: 1px;
 }
 
+
+
+/* MUZIKA */
+
 .music-box {
+
     margin: 60px auto;
     padding: 25px;
+
     border: 1px solid #f7eadb;
     max-width: 420px;
+
 }
 
+
 .music-box a {
+
     color: #f7eadb;
     text-decoration: none;
     font-size: 24px;
+
 }
+
+
+
+/* MENIU */
 
 .menu a {
+
     display:block;
-    padding:25px 5px;
-    border-top:1px solid rgba(247,234,219,0.3);
+
+    padding: 25px 5px;
+
+    border-top: 1px solid rgba(247,234,219,0.3);
+
     color:#f7eadb;
+
     text-decoration:none;
+
     font-size:32px;
+
 }
+
 
 .menu a:last-child {
+
     border-bottom:1px solid rgba(247,234,219,0.3);
+
 }
 
-@media (max-width:600px) {
+
+
+/* TELEFONAS */
+
+@media (max-width: 600px) {
 
 .name {
-    font-size:60px;
+    font-size: 60px;
 }
 
 .and {
-    font-size:45px;
+    font-size: 45px;
 }
 
 .place {
-    font-size:55px;
+    font-size: 55px;
 }
 
 .date {
-    font-size:24px;
+    font-size: 24px;
 }
 
 .countdown-title {
-    font-size:23px;
+    font-size: 23px;
 }
 
 .countdown {
-    font-size:17px;
+    font-size: 17px;
 }
 
 .music-box a {
-    font-size:20px;
+    font-size: 20px;
 }
 
 .menu a {
-    font-size:26px;
+    font-size: 26px;
 }
 
 }
+
 
 </style>
 
 </head>
 
+
 <body>
 
+
 <div class="container">
+
 
 <div class="photo">
 <img src="foto.jpg" alt="Brigita ir Rimvydas">
 </div>
 
+
+
 <div class="name">
 Brigita
 </div>
+
 
 <div class="and">
 &
 </div>
 
+
 <div class="name">
 Rimvydas
 </div>
+
+
 
 <div class="place">
 Brovkai
 </div>
 
+
+
 <div class="date">
 2027 m. rugpjūčio 27 d.
 </div>
+
+
 
 <div class="countdown-title">
 Iki vestuvių liko
 </div>
 
+
 <div class="countdown" id="timer">
 </div>
+
 
 
 <div class="music-box">
@@ -188,42 +246,53 @@ Spustelėkite ir pasinerkite<br>
 </div>
 
 
+
+
 <div class="menu">
 
 <a href="istorija.html">
 Mūsų istorija
 </a>
 
+
 <a href="ceremonija.html">
 Santuokos ceremonija
 </a>
+
 
 <a href="svente.html">
 Vestuvių šventė
 </a>
 
+
 <a href="informacija.html">
 Šventės detalės
 </a>
+
 
 <a href="rsvp.html">
 RSVP anketa
 </a>
 
-</div>
 
 </div>
+
+
+</div>
+
 
 
 <script>
 
 var vestuves = new Date("August 27, 2027 14:00:00").getTime();
 
+
 var x = setInterval(function(){
 
 var dabar = new Date().getTime();
 
 var skirtumas = vestuves - dabar;
+
 
 var dienos = Math.floor(skirtumas / (1000*60*60*24));
 
@@ -240,9 +309,12 @@ valandos + " val. " +
 minutes + " min. " +
 sekundes + " sek.";
 
+
 },1000);
 
+
 </script>
+
 
 </body>
 </html>
