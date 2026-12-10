@@ -8,109 +8,201 @@
 
 <style>
 
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Great+Vibes&display=swap');
+
 body {
     margin: 0;
-    font-family: Georgia, serif;
-    background: #f5ede3;
-    color: #4b2b1f;
+    background: #3a2118;
+    color: #f5eadc;
     text-align: center;
+    font-family: 'Cormorant Garamond', serif;
 }
 
-header {
-    background: #4b2b1f;
-    color: #fff8f0;
-    padding: 60px 20px;
+.container {
+    max-width: 700px;
+    margin: auto;
+    padding: 40px 25px;
 }
 
-h1 {
-    font-size: 42px;
-    letter-spacing: 3px;
-}
 
-h2 {
-    font-weight: normal;
-}
+/* nuotrauka */
 
-.nuotrauka {
-    height: 300px;
-    margin: 40px auto;
-    max-width: 800px;
-    background: #fffaf5;
-    border: 2px dashed #8b5a3c;
+.photo {
+    height: 420px;
+    background: #4a2b20;
+    border: 1px solid rgba(255,255,255,0.2);
     display: flex;
     align-items: center;
     justify-content: center;
+    margin-bottom: 60px;
+    font-size: 20px;
 }
 
-.mygtukas {
-    display: block;
-    margin: 20px auto;
-    padding: 15px 25px;
-    width: 260px;
-    background: #4b2b1f;
-    color: white;
+
+/* vardai */
+
+.brigita {
+    font-size: 80px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.and {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    margin: 10px;
+}
+
+.rimvydas {
+    font-family: 'Great Vibes', cursive;
+    font-size: 90px;
+}
+
+
+.date {
+    margin-top: 40px;
+    font-size: 28px;
+    letter-spacing: 4px;
+}
+
+.place {
+    font-size: 24px;
+    margin-top: 15px;
+}
+
+
+/* muzika */
+
+.music {
+    margin: 70px 20px;
+}
+
+.music a {
+    color: #f5eadc;
     text-decoration: none;
-    border-radius: 30px;
+    font-size: 25px;
 }
 
-.mygtukas:hover {
-    background: #7a5035;
+
+/* meniu */
+
+.menu {
+    margin-top: 50px;
 }
+
+
+.menu a {
+
+    display:block;
+    padding:35px 10px;
+    border-top:1px solid rgba(255,255,255,0.25);
+
+    color:#f5eadc;
+    text-decoration:none;
+
+    font-size:35px;
+
+}
+
+
+.menu a:last-child {
+    border-bottom:1px solid rgba(255,255,255,0.25);
+}
+
+
+.menu a:hover {
+    opacity:0.7;
+}
+
 
 </style>
 
 </head>
 
+
 <body>
 
-<header>
 
-<h1>BRIGITA IR RIMVYDAS</h1>
-
-<h2>2027 08 27</h2>
-
-<p>Brovkai</p>
-
-</header>
+<div class="container">
 
 
-<div class="nuotrauka">
-📷 ČIA BUS JŪSŲ DIDELĖ NUOTRAUKA
+<div class="photo">
+ČIA BUS JŪSŲ NUOTRAUKA
 </div>
 
 
-<a class="mygtukas" 
-href="https://www.youtube.com/watch?v=3a0apQS0Khg"
-target="_blank">
 
-🎵 Spustelėkite ir pasinerkite į mūsų ypatingos dienos nuotaiką
+<div class="brigita">
+Brigita
+</div>
+
+
+<div class="and">
+&
+</div>
+
+
+<div class="rimvydas">
+Rimvydas
+</div>
+
+
+
+<div class="date">
+2027 m. rugpjūčio 27 d.
+</div>
+
+
+<div class="place">
+Brovkai
+</div>
+
+
+
+<div class="music">
+
+<a href="https://www.youtube.com/watch?v=3a0apQS0Khg" target="_blank">
+
+Spustelėkite ir pasinerkite<br>
+į mūsų ypatingos dienos nuotaiką
 
 </a>
 
+</div>
 
-<a class="mygtukas" href="#">
-🤎 Mūsų istorija
+
+
+<div class="menu">
+
+<a href="#">
+Mūsų istorija
 </a>
 
 
-<a class="mygtukas" href="#">
-⛪ Santuokos ceremonija
+<a href="#">
+Santuokos ceremonija
 </a>
 
 
-<a class="mygtukas" href="#">
-🥂 Vestuvių šventė
+<a href="#">
+Vestuvių šventė
 </a>
 
 
-<a class="mygtukas" href="#">
-✨ Šventės detalės
+<a href="#">
+Šventės detalės
 </a>
 
 
-<a class="mygtukas" href="#">
-💌 RSVP anketa
+<a href="#">
+RSVP anketa
 </a>
+
+
+</div>
+
+
+</div>
 
 
 </body>
